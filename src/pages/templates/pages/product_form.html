@@ -1,0 +1,85 @@
+{% extends "layouts/index.html" %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block body %}
+
+  <style>
+    .product-form {
+      width: 100%;
+      max-width: 500px;
+      padding: 25px;
+      border: 1px solid #CCCCCC;
+      border-radius: 8px;
+      background-color: #FFFFFF;
+    }
+
+    .product-form p {
+      margin-bottom: 15px;
+    }
+
+    .product-form label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #374151;
+    }
+
+    .product-form input,
+    .product-form textarea {
+      display: block;
+      width: 100%;
+      padding: 8px 12px;
+      border: 1px solid #CCCCCC;
+      border-radius: 6px;
+      background-color: #FFFFFF;
+      box-sizing: border-box;
+    }
+
+    .product-form textarea {
+      height: 90px;
+      resize: vertical;
+    }
+
+    .product-form input:focus,
+    .product-form textarea:focus {
+      outline: 2px solid #166534;
+      border-color: #166534;
+    }
+
+    .product-form .errorlist {
+      color: #B91C1C;
+      margin-bottom: 5px;
+    }
+  </style>
+
+  <div style="padding: 40px;">
+
+    <h1 style="font-size: 32px; color: #166534; font-weight: bold;">
+      El Buen Mandado
+    </h1>
+
+    <h2 style="font-size: 24px; margin-bottom: 20px;">
+      {{ title }}
+    </h2>
+
+    <!-- Formulario del producto -->
+    <form method="post" class="product-form">
+      {% csrf_token %}
+
+      {{ form.as_p }}
+
+      <button type="submit"
+              style="background-color: #166534; color: #FFFFFF; padding: 10px 15px; border-radius: 6px; margin-top: 10px;">
+        Guardar producto
+      </button>
+
+      <a href="{% url 'product_list' %}"
+         style="color: #166534; margin-left: 15px;">
+        Cancelar
+      </a>
+    </form>
+
+  </div>
+
+{% endblock %}

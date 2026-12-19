@@ -1,0 +1,54 @@
+{% extends "layouts/index.html" %}
+
+{% block title %}Detalle del producto{% endblock %}
+
+{% block body %}
+  <div style="padding: 40px;">
+
+    <h1 style="font-size: 32px; color: #166534; font-weight: bold;">
+      El Buen Mandado
+    </h1>
+
+    <h2 style="font-size: 24px;">
+      Detalle del producto
+    </h2>
+
+    <!-- Información del producto -->
+    <div style="margin-top: 20px; padding: 20px; border: 1px solid #CCCCCC; border-radius: 8px;">
+
+      <h3 style="font-size: 22px; color: #166534;">
+        {{ product.name }}
+      </h3>
+
+      <p><strong>Categoría:</strong> {{ product.category }}</p>
+      <p><strong>Precio:</strong> ${{ product.price|floatformat:2 }}</p>
+      <p><strong>Stock:</strong> {{ product.stock }} unidades</p>
+      <p><strong>Descripción:</strong> {{ product.description }}</p>
+      <p><strong>Vendedor:</strong> {{ product.seller }}</p>
+      <p><strong>Color:</strong> {{ product.color|default:"No aplica" }}</p>
+      <p><strong>Dimensiones:</strong> {{ product.product_dimensions|default:"No aplica" }}</p>
+
+      {% if user.is_authenticated %}
+        <div style="margin-top: 20px;">
+          <a href="{% url 'product_update' product.id %}"
+             style="color: #2563EB; margin-right: 15px;">
+            Editar producto
+          </a>
+
+          <a href="{% url 'product_delete' product.id %}"
+             style="color: #B91C1C;">
+            Eliminar producto
+          </a>
+        </div>
+      {% endif %}
+
+    </div>
+
+    <div style="margin-top: 30px;">
+      <a href="{% url 'product_list' %}" style="color: #166534;">
+        Volver al listado
+      </a>
+    </div>
+
+  </div>
+{% endblock %}

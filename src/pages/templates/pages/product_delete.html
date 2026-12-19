@@ -1,0 +1,34 @@
+{% extends "layouts/index.html" %}
+
+{% block title %}Eliminar producto{% endblock %}
+
+{% block body %}
+  <div style="padding: 40px;">
+
+    <h1 style="font-size: 32px; color: #166534; font-weight: bold;">
+      El Buen Mandado
+    </h1>
+
+    <h2 style="font-size: 24px; margin-bottom: 20px;">
+      Eliminar producto
+    </h2>
+
+    <p>¿Estás seguro de que deseas eliminar {{ product.name }}?</p>
+
+    <!-- Confirmar eliminación -->
+    <form method="post">
+      {% csrf_token %}
+
+      <button type="submit"
+              style="background-color: #B91C1C; color: #FFFFFF; padding: 10px 15px; border-radius: 6px; margin-top: 20px;">
+        Eliminar producto
+      </button>
+
+      <a href="{% url 'product_list' %}"
+         style="color: #166534; margin-left: 15px;">
+        Cancelar
+      </a>
+    </form>
+
+  </div>
+{% endblock %}
