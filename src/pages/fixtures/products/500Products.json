@@ -1,0 +1,7002 @@
+[
+{
+    "model": "pages.productmodel",
+    "pk": 1,
+    "fields": {
+        "name": "Producto 1",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 1",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 2,
+    "fields": {
+        "name": "Producto 2",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 2",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 3,
+    "fields": {
+        "name": "Producto 3",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 3",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 4,
+    "fields": {
+        "name": "Producto 4",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 4",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 5,
+    "fields": {
+        "name": "Producto 5",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 5",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 6,
+    "fields": {
+        "name": "Producto 6",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 6",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 7,
+    "fields": {
+        "name": "Producto 7",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 7",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 8,
+    "fields": {
+        "name": "Producto 8",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 8",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 9,
+    "fields": {
+        "name": "Producto 9",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 9",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 10,
+    "fields": {
+        "name": "Producto 10",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 10",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 11,
+    "fields": {
+        "name": "Producto 11",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 11",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 12,
+    "fields": {
+        "name": "Producto 12",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 12",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 13,
+    "fields": {
+        "name": "Producto 13",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 13",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 14,
+    "fields": {
+        "name": "Producto 14",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 14",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 15,
+    "fields": {
+        "name": "Producto 15",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 15",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 16,
+    "fields": {
+        "name": "Producto 16",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 16",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 17,
+    "fields": {
+        "name": "Producto 17",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 17",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 18,
+    "fields": {
+        "name": "Producto 18",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 18",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 19,
+    "fields": {
+        "name": "Producto 19",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 19",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 20,
+    "fields": {
+        "name": "Producto 20",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 20",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 21,
+    "fields": {
+        "name": "Producto 21",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 21",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 22,
+    "fields": {
+        "name": "Producto 22",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 22",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 23,
+    "fields": {
+        "name": "Producto 23",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 23",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 24,
+    "fields": {
+        "name": "Producto 24",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 24",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 25,
+    "fields": {
+        "name": "Producto 25",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 25",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 26,
+    "fields": {
+        "name": "Producto 26",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 26",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 27,
+    "fields": {
+        "name": "Producto 27",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 27",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 28,
+    "fields": {
+        "name": "Producto 28",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 28",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 29,
+    "fields": {
+        "name": "Producto 29",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 29",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 30,
+    "fields": {
+        "name": "Producto 30",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 30",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 31,
+    "fields": {
+        "name": "Producto 31",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 31",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 32,
+    "fields": {
+        "name": "Producto 32",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 32",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 33,
+    "fields": {
+        "name": "Producto 33",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 33",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 34,
+    "fields": {
+        "name": "Producto 34",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 34",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 35,
+    "fields": {
+        "name": "Producto 35",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 35",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 36,
+    "fields": {
+        "name": "Producto 36",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 36",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 37,
+    "fields": {
+        "name": "Producto 37",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 37",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 38,
+    "fields": {
+        "name": "Producto 38",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 38",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 39,
+    "fields": {
+        "name": "Producto 39",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 39",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 40,
+    "fields": {
+        "name": "Producto 40",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 40",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 41,
+    "fields": {
+        "name": "Producto 41",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 41",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 42,
+    "fields": {
+        "name": "Producto 42",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 42",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 43,
+    "fields": {
+        "name": "Producto 43",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 43",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 44,
+    "fields": {
+        "name": "Producto 44",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 44",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 45,
+    "fields": {
+        "name": "Producto 45",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 45",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 46,
+    "fields": {
+        "name": "Producto 46",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 46",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 47,
+    "fields": {
+        "name": "Producto 47",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 47",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 48,
+    "fields": {
+        "name": "Producto 48",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 48",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 49,
+    "fields": {
+        "name": "Producto 49",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 49",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 50,
+    "fields": {
+        "name": "Producto 50",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 50",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 51,
+    "fields": {
+        "name": "Producto 51",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 51",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 52,
+    "fields": {
+        "name": "Producto 52",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 52",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 53,
+    "fields": {
+        "name": "Producto 53",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 53",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 54,
+    "fields": {
+        "name": "Producto 54",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 54",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 55,
+    "fields": {
+        "name": "Producto 55",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 55",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 56,
+    "fields": {
+        "name": "Producto 56",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 56",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 57,
+    "fields": {
+        "name": "Producto 57",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 57",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 58,
+    "fields": {
+        "name": "Producto 58",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 58",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 59,
+    "fields": {
+        "name": "Producto 59",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 59",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 60,
+    "fields": {
+        "name": "Producto 60",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 60",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 61,
+    "fields": {
+        "name": "Producto 61",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 61",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 62,
+    "fields": {
+        "name": "Producto 62",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 62",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 63,
+    "fields": {
+        "name": "Producto 63",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 63",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 64,
+    "fields": {
+        "name": "Producto 64",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 64",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 65,
+    "fields": {
+        "name": "Producto 65",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 65",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 66,
+    "fields": {
+        "name": "Producto 66",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 66",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 67,
+    "fields": {
+        "name": "Producto 67",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 67",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 68,
+    "fields": {
+        "name": "Producto 68",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 68",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 69,
+    "fields": {
+        "name": "Producto 69",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 69",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 70,
+    "fields": {
+        "name": "Producto 70",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 70",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 71,
+    "fields": {
+        "name": "Producto 71",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 71",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 72,
+    "fields": {
+        "name": "Producto 72",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 72",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 73,
+    "fields": {
+        "name": "Producto 73",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 73",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 74,
+    "fields": {
+        "name": "Producto 74",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 74",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 75,
+    "fields": {
+        "name": "Producto 75",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 75",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 76,
+    "fields": {
+        "name": "Producto 76",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 76",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 77,
+    "fields": {
+        "name": "Producto 77",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 77",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 78,
+    "fields": {
+        "name": "Producto 78",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 78",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 79,
+    "fields": {
+        "name": "Producto 79",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 79",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 80,
+    "fields": {
+        "name": "Producto 80",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 80",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 81,
+    "fields": {
+        "name": "Producto 81",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 81",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 82,
+    "fields": {
+        "name": "Producto 82",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 82",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 83,
+    "fields": {
+        "name": "Producto 83",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 83",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 84,
+    "fields": {
+        "name": "Producto 84",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 84",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 85,
+    "fields": {
+        "name": "Producto 85",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 85",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 86,
+    "fields": {
+        "name": "Producto 86",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 86",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 87,
+    "fields": {
+        "name": "Producto 87",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 87",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 88,
+    "fields": {
+        "name": "Producto 88",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 88",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 89,
+    "fields": {
+        "name": "Producto 89",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 89",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 90,
+    "fields": {
+        "name": "Producto 90",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 90",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 91,
+    "fields": {
+        "name": "Producto 91",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 91",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 92,
+    "fields": {
+        "name": "Producto 92",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 92",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 93,
+    "fields": {
+        "name": "Producto 93",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 93",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 94,
+    "fields": {
+        "name": "Producto 94",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 94",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 95,
+    "fields": {
+        "name": "Producto 95",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 95",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 96,
+    "fields": {
+        "name": "Producto 96",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 96",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 97,
+    "fields": {
+        "name": "Producto 97",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 97",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 98,
+    "fields": {
+        "name": "Producto 98",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 98",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 99,
+    "fields": {
+        "name": "Producto 99",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 99",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 100,
+    "fields": {
+        "name": "Producto 100",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 100",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 101,
+    "fields": {
+        "name": "Producto 101",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 101",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 102,
+    "fields": {
+        "name": "Producto 102",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 102",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 103,
+    "fields": {
+        "name": "Producto 103",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 103",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 104,
+    "fields": {
+        "name": "Producto 104",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 104",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 105,
+    "fields": {
+        "name": "Producto 105",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 105",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 106,
+    "fields": {
+        "name": "Producto 106",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 106",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 107,
+    "fields": {
+        "name": "Producto 107",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 107",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 108,
+    "fields": {
+        "name": "Producto 108",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 108",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 109,
+    "fields": {
+        "name": "Producto 109",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 109",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 110,
+    "fields": {
+        "name": "Producto 110",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 110",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 111,
+    "fields": {
+        "name": "Producto 111",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 111",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 112,
+    "fields": {
+        "name": "Producto 112",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 112",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 113,
+    "fields": {
+        "name": "Producto 113",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 113",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 114,
+    "fields": {
+        "name": "Producto 114",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 114",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 115,
+    "fields": {
+        "name": "Producto 115",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 115",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 116,
+    "fields": {
+        "name": "Producto 116",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 116",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 117,
+    "fields": {
+        "name": "Producto 117",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 117",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 118,
+    "fields": {
+        "name": "Producto 118",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 118",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 119,
+    "fields": {
+        "name": "Producto 119",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 119",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 120,
+    "fields": {
+        "name": "Producto 120",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 120",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 121,
+    "fields": {
+        "name": "Producto 121",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 121",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 122,
+    "fields": {
+        "name": "Producto 122",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 122",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 123,
+    "fields": {
+        "name": "Producto 123",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 123",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 124,
+    "fields": {
+        "name": "Producto 124",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 124",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 125,
+    "fields": {
+        "name": "Producto 125",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 125",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 126,
+    "fields": {
+        "name": "Producto 126",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 126",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 127,
+    "fields": {
+        "name": "Producto 127",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 127",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 128,
+    "fields": {
+        "name": "Producto 128",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 128",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 129,
+    "fields": {
+        "name": "Producto 129",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 129",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 130,
+    "fields": {
+        "name": "Producto 130",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 130",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 131,
+    "fields": {
+        "name": "Producto 131",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 131",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 132,
+    "fields": {
+        "name": "Producto 132",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 132",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 133,
+    "fields": {
+        "name": "Producto 133",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 133",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 134,
+    "fields": {
+        "name": "Producto 134",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 134",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 135,
+    "fields": {
+        "name": "Producto 135",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 135",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 136,
+    "fields": {
+        "name": "Producto 136",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 136",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 137,
+    "fields": {
+        "name": "Producto 137",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 137",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 138,
+    "fields": {
+        "name": "Producto 138",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 138",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 139,
+    "fields": {
+        "name": "Producto 139",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 139",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 140,
+    "fields": {
+        "name": "Producto 140",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 140",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 141,
+    "fields": {
+        "name": "Producto 141",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 141",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 142,
+    "fields": {
+        "name": "Producto 142",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 142",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 143,
+    "fields": {
+        "name": "Producto 143",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 143",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 144,
+    "fields": {
+        "name": "Producto 144",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 144",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 145,
+    "fields": {
+        "name": "Producto 145",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 145",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 146,
+    "fields": {
+        "name": "Producto 146",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 146",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 147,
+    "fields": {
+        "name": "Producto 147",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 147",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 148,
+    "fields": {
+        "name": "Producto 148",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 148",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 149,
+    "fields": {
+        "name": "Producto 149",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 149",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 150,
+    "fields": {
+        "name": "Producto 150",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 150",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 151,
+    "fields": {
+        "name": "Producto 151",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 151",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 152,
+    "fields": {
+        "name": "Producto 152",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 152",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 153,
+    "fields": {
+        "name": "Producto 153",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 153",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 154,
+    "fields": {
+        "name": "Producto 154",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 154",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 155,
+    "fields": {
+        "name": "Producto 155",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 155",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 156,
+    "fields": {
+        "name": "Producto 156",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 156",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 157,
+    "fields": {
+        "name": "Producto 157",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 157",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 158,
+    "fields": {
+        "name": "Producto 158",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 158",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 159,
+    "fields": {
+        "name": "Producto 159",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 159",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 160,
+    "fields": {
+        "name": "Producto 160",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 160",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 161,
+    "fields": {
+        "name": "Producto 161",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 161",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 162,
+    "fields": {
+        "name": "Producto 162",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 162",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 163,
+    "fields": {
+        "name": "Producto 163",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 163",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 164,
+    "fields": {
+        "name": "Producto 164",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 164",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 165,
+    "fields": {
+        "name": "Producto 165",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 165",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 166,
+    "fields": {
+        "name": "Producto 166",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 166",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 167,
+    "fields": {
+        "name": "Producto 167",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 167",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 168,
+    "fields": {
+        "name": "Producto 168",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 168",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 169,
+    "fields": {
+        "name": "Producto 169",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 169",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 170,
+    "fields": {
+        "name": "Producto 170",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 170",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 171,
+    "fields": {
+        "name": "Producto 171",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 171",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 172,
+    "fields": {
+        "name": "Producto 172",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 172",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 173,
+    "fields": {
+        "name": "Producto 173",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 173",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 174,
+    "fields": {
+        "name": "Producto 174",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 174",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 175,
+    "fields": {
+        "name": "Producto 175",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 175",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 176,
+    "fields": {
+        "name": "Producto 176",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 176",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 177,
+    "fields": {
+        "name": "Producto 177",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 177",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 178,
+    "fields": {
+        "name": "Producto 178",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 178",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 179,
+    "fields": {
+        "name": "Producto 179",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 179",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 180,
+    "fields": {
+        "name": "Producto 180",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 180",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 181,
+    "fields": {
+        "name": "Producto 181",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 181",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 182,
+    "fields": {
+        "name": "Producto 182",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 182",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 183,
+    "fields": {
+        "name": "Producto 183",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 183",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 184,
+    "fields": {
+        "name": "Producto 184",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 184",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 185,
+    "fields": {
+        "name": "Producto 185",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 185",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 186,
+    "fields": {
+        "name": "Producto 186",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 186",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 187,
+    "fields": {
+        "name": "Producto 187",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 187",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 188,
+    "fields": {
+        "name": "Producto 188",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 188",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 189,
+    "fields": {
+        "name": "Producto 189",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 189",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 190,
+    "fields": {
+        "name": "Producto 190",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 190",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 191,
+    "fields": {
+        "name": "Producto 191",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 191",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 192,
+    "fields": {
+        "name": "Producto 192",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 192",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 193,
+    "fields": {
+        "name": "Producto 193",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 193",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 194,
+    "fields": {
+        "name": "Producto 194",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 194",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 195,
+    "fields": {
+        "name": "Producto 195",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 195",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 196,
+    "fields": {
+        "name": "Producto 196",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 196",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 197,
+    "fields": {
+        "name": "Producto 197",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 197",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 198,
+    "fields": {
+        "name": "Producto 198",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 198",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 199,
+    "fields": {
+        "name": "Producto 199",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 199",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 200,
+    "fields": {
+        "name": "Producto 200",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 200",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 201,
+    "fields": {
+        "name": "Producto 201",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 201",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 202,
+    "fields": {
+        "name": "Producto 202",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 202",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 203,
+    "fields": {
+        "name": "Producto 203",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 203",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 204,
+    "fields": {
+        "name": "Producto 204",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 204",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 205,
+    "fields": {
+        "name": "Producto 205",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 205",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 206,
+    "fields": {
+        "name": "Producto 206",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 206",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 207,
+    "fields": {
+        "name": "Producto 207",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 207",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 208,
+    "fields": {
+        "name": "Producto 208",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 208",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 209,
+    "fields": {
+        "name": "Producto 209",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 209",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 210,
+    "fields": {
+        "name": "Producto 210",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 210",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 211,
+    "fields": {
+        "name": "Producto 211",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 211",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 212,
+    "fields": {
+        "name": "Producto 212",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 212",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 213,
+    "fields": {
+        "name": "Producto 213",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 213",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 214,
+    "fields": {
+        "name": "Producto 214",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 214",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 215,
+    "fields": {
+        "name": "Producto 215",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 215",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 216,
+    "fields": {
+        "name": "Producto 216",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 216",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 217,
+    "fields": {
+        "name": "Producto 217",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 217",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 218,
+    "fields": {
+        "name": "Producto 218",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 218",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 219,
+    "fields": {
+        "name": "Producto 219",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 219",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 220,
+    "fields": {
+        "name": "Producto 220",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 220",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 221,
+    "fields": {
+        "name": "Producto 221",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 221",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 222,
+    "fields": {
+        "name": "Producto 222",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 222",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 223,
+    "fields": {
+        "name": "Producto 223",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 223",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 224,
+    "fields": {
+        "name": "Producto 224",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 224",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 225,
+    "fields": {
+        "name": "Producto 225",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 225",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 226,
+    "fields": {
+        "name": "Producto 226",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 226",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 227,
+    "fields": {
+        "name": "Producto 227",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 227",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 228,
+    "fields": {
+        "name": "Producto 228",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 228",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 229,
+    "fields": {
+        "name": "Producto 229",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 229",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 230,
+    "fields": {
+        "name": "Producto 230",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 230",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 231,
+    "fields": {
+        "name": "Producto 231",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 231",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 232,
+    "fields": {
+        "name": "Producto 232",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 232",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 233,
+    "fields": {
+        "name": "Producto 233",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 233",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 234,
+    "fields": {
+        "name": "Producto 234",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 234",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 235,
+    "fields": {
+        "name": "Producto 235",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 235",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 236,
+    "fields": {
+        "name": "Producto 236",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 236",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 237,
+    "fields": {
+        "name": "Producto 237",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 237",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 238,
+    "fields": {
+        "name": "Producto 238",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 238",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 239,
+    "fields": {
+        "name": "Producto 239",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 239",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 240,
+    "fields": {
+        "name": "Producto 240",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 240",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 241,
+    "fields": {
+        "name": "Producto 241",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 241",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 242,
+    "fields": {
+        "name": "Producto 242",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 242",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 243,
+    "fields": {
+        "name": "Producto 243",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 243",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 244,
+    "fields": {
+        "name": "Producto 244",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 244",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 245,
+    "fields": {
+        "name": "Producto 245",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 245",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 246,
+    "fields": {
+        "name": "Producto 246",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 246",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 247,
+    "fields": {
+        "name": "Producto 247",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 247",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 248,
+    "fields": {
+        "name": "Producto 248",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 248",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 249,
+    "fields": {
+        "name": "Producto 249",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 249",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 250,
+    "fields": {
+        "name": "Producto 250",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 250",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 251,
+    "fields": {
+        "name": "Producto 251",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 251",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 252,
+    "fields": {
+        "name": "Producto 252",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 252",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 253,
+    "fields": {
+        "name": "Producto 253",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 253",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 254,
+    "fields": {
+        "name": "Producto 254",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 254",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 255,
+    "fields": {
+        "name": "Producto 255",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 255",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 256,
+    "fields": {
+        "name": "Producto 256",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 256",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 257,
+    "fields": {
+        "name": "Producto 257",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 257",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 258,
+    "fields": {
+        "name": "Producto 258",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 258",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 259,
+    "fields": {
+        "name": "Producto 259",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 259",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 260,
+    "fields": {
+        "name": "Producto 260",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 260",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 261,
+    "fields": {
+        "name": "Producto 261",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 261",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 262,
+    "fields": {
+        "name": "Producto 262",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 262",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 263,
+    "fields": {
+        "name": "Producto 263",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 263",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 264,
+    "fields": {
+        "name": "Producto 264",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 264",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 265,
+    "fields": {
+        "name": "Producto 265",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 265",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 266,
+    "fields": {
+        "name": "Producto 266",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 266",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 267,
+    "fields": {
+        "name": "Producto 267",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 267",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 268,
+    "fields": {
+        "name": "Producto 268",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 268",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 269,
+    "fields": {
+        "name": "Producto 269",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 269",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 270,
+    "fields": {
+        "name": "Producto 270",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 270",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 271,
+    "fields": {
+        "name": "Producto 271",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 271",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 272,
+    "fields": {
+        "name": "Producto 272",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 272",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 273,
+    "fields": {
+        "name": "Producto 273",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 273",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 274,
+    "fields": {
+        "name": "Producto 274",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 274",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 275,
+    "fields": {
+        "name": "Producto 275",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 275",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 276,
+    "fields": {
+        "name": "Producto 276",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 276",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 277,
+    "fields": {
+        "name": "Producto 277",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 277",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 278,
+    "fields": {
+        "name": "Producto 278",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 278",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 279,
+    "fields": {
+        "name": "Producto 279",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 279",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 280,
+    "fields": {
+        "name": "Producto 280",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 280",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 281,
+    "fields": {
+        "name": "Producto 281",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 281",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 282,
+    "fields": {
+        "name": "Producto 282",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 282",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 283,
+    "fields": {
+        "name": "Producto 283",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 283",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 284,
+    "fields": {
+        "name": "Producto 284",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 284",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 285,
+    "fields": {
+        "name": "Producto 285",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 285",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 286,
+    "fields": {
+        "name": "Producto 286",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 286",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 287,
+    "fields": {
+        "name": "Producto 287",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 287",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 288,
+    "fields": {
+        "name": "Producto 288",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 288",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 289,
+    "fields": {
+        "name": "Producto 289",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 289",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 290,
+    "fields": {
+        "name": "Producto 290",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 290",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 291,
+    "fields": {
+        "name": "Producto 291",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 291",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 292,
+    "fields": {
+        "name": "Producto 292",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 292",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 293,
+    "fields": {
+        "name": "Producto 293",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 293",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 294,
+    "fields": {
+        "name": "Producto 294",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 294",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 295,
+    "fields": {
+        "name": "Producto 295",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 295",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 296,
+    "fields": {
+        "name": "Producto 296",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 296",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 297,
+    "fields": {
+        "name": "Producto 297",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 297",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 298,
+    "fields": {
+        "name": "Producto 298",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 298",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 299,
+    "fields": {
+        "name": "Producto 299",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 299",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 300,
+    "fields": {
+        "name": "Producto 300",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 300",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 301,
+    "fields": {
+        "name": "Producto 301",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 301",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 302,
+    "fields": {
+        "name": "Producto 302",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 302",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 303,
+    "fields": {
+        "name": "Producto 303",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 303",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 304,
+    "fields": {
+        "name": "Producto 304",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 304",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 305,
+    "fields": {
+        "name": "Producto 305",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 305",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 306,
+    "fields": {
+        "name": "Producto 306",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 306",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 307,
+    "fields": {
+        "name": "Producto 307",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 307",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 308,
+    "fields": {
+        "name": "Producto 308",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 308",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 309,
+    "fields": {
+        "name": "Producto 309",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 309",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 310,
+    "fields": {
+        "name": "Producto 310",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 310",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 311,
+    "fields": {
+        "name": "Producto 311",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 311",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 312,
+    "fields": {
+        "name": "Producto 312",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 312",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 313,
+    "fields": {
+        "name": "Producto 313",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 313",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 314,
+    "fields": {
+        "name": "Producto 314",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 314",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 315,
+    "fields": {
+        "name": "Producto 315",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 315",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 316,
+    "fields": {
+        "name": "Producto 316",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 316",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 317,
+    "fields": {
+        "name": "Producto 317",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 317",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 318,
+    "fields": {
+        "name": "Producto 318",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 318",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 319,
+    "fields": {
+        "name": "Producto 319",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 319",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 320,
+    "fields": {
+        "name": "Producto 320",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 320",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 321,
+    "fields": {
+        "name": "Producto 321",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 321",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 322,
+    "fields": {
+        "name": "Producto 322",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 322",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 323,
+    "fields": {
+        "name": "Producto 323",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 323",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 324,
+    "fields": {
+        "name": "Producto 324",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 324",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 325,
+    "fields": {
+        "name": "Producto 325",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 325",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 326,
+    "fields": {
+        "name": "Producto 326",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 326",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 327,
+    "fields": {
+        "name": "Producto 327",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 327",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 328,
+    "fields": {
+        "name": "Producto 328",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 328",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 329,
+    "fields": {
+        "name": "Producto 329",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 329",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 330,
+    "fields": {
+        "name": "Producto 330",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 330",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 331,
+    "fields": {
+        "name": "Producto 331",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 331",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 332,
+    "fields": {
+        "name": "Producto 332",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 332",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 333,
+    "fields": {
+        "name": "Producto 333",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 333",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 334,
+    "fields": {
+        "name": "Producto 334",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 334",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 335,
+    "fields": {
+        "name": "Producto 335",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 335",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 336,
+    "fields": {
+        "name": "Producto 336",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 336",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 337,
+    "fields": {
+        "name": "Producto 337",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 337",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 338,
+    "fields": {
+        "name": "Producto 338",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 338",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 339,
+    "fields": {
+        "name": "Producto 339",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 339",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 340,
+    "fields": {
+        "name": "Producto 340",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 340",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 341,
+    "fields": {
+        "name": "Producto 341",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 341",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 342,
+    "fields": {
+        "name": "Producto 342",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 342",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 343,
+    "fields": {
+        "name": "Producto 343",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 343",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 344,
+    "fields": {
+        "name": "Producto 344",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 344",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 345,
+    "fields": {
+        "name": "Producto 345",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 345",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 346,
+    "fields": {
+        "name": "Producto 346",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 346",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 347,
+    "fields": {
+        "name": "Producto 347",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 347",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 348,
+    "fields": {
+        "name": "Producto 348",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 348",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 349,
+    "fields": {
+        "name": "Producto 349",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 349",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 350,
+    "fields": {
+        "name": "Producto 350",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 350",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 351,
+    "fields": {
+        "name": "Producto 351",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 351",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 352,
+    "fields": {
+        "name": "Producto 352",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 352",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 353,
+    "fields": {
+        "name": "Producto 353",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 353",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 354,
+    "fields": {
+        "name": "Producto 354",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 354",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 355,
+    "fields": {
+        "name": "Producto 355",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 355",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 356,
+    "fields": {
+        "name": "Producto 356",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 356",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 357,
+    "fields": {
+        "name": "Producto 357",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 357",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 358,
+    "fields": {
+        "name": "Producto 358",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 358",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 359,
+    "fields": {
+        "name": "Producto 359",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 359",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 360,
+    "fields": {
+        "name": "Producto 360",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 360",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 361,
+    "fields": {
+        "name": "Producto 361",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 361",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 362,
+    "fields": {
+        "name": "Producto 362",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 362",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 363,
+    "fields": {
+        "name": "Producto 363",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 363",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 364,
+    "fields": {
+        "name": "Producto 364",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 364",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 365,
+    "fields": {
+        "name": "Producto 365",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 365",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 366,
+    "fields": {
+        "name": "Producto 366",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 366",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 367,
+    "fields": {
+        "name": "Producto 367",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 367",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 368,
+    "fields": {
+        "name": "Producto 368",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 368",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 369,
+    "fields": {
+        "name": "Producto 369",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 369",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 370,
+    "fields": {
+        "name": "Producto 370",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 370",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 371,
+    "fields": {
+        "name": "Producto 371",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 371",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 372,
+    "fields": {
+        "name": "Producto 372",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 372",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 373,
+    "fields": {
+        "name": "Producto 373",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 373",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 374,
+    "fields": {
+        "name": "Producto 374",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 374",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 375,
+    "fields": {
+        "name": "Producto 375",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 375",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 376,
+    "fields": {
+        "name": "Producto 376",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 376",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 377,
+    "fields": {
+        "name": "Producto 377",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 377",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 378,
+    "fields": {
+        "name": "Producto 378",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 378",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 379,
+    "fields": {
+        "name": "Producto 379",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 379",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 380,
+    "fields": {
+        "name": "Producto 380",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 380",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 381,
+    "fields": {
+        "name": "Producto 381",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 381",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 382,
+    "fields": {
+        "name": "Producto 382",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 382",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 383,
+    "fields": {
+        "name": "Producto 383",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 383",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 384,
+    "fields": {
+        "name": "Producto 384",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 384",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 385,
+    "fields": {
+        "name": "Producto 385",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 385",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 386,
+    "fields": {
+        "name": "Producto 386",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 386",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 387,
+    "fields": {
+        "name": "Producto 387",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 387",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 388,
+    "fields": {
+        "name": "Producto 388",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 388",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 389,
+    "fields": {
+        "name": "Producto 389",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 389",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 390,
+    "fields": {
+        "name": "Producto 390",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 390",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 391,
+    "fields": {
+        "name": "Producto 391",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 391",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 392,
+    "fields": {
+        "name": "Producto 392",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 392",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 393,
+    "fields": {
+        "name": "Producto 393",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 393",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 394,
+    "fields": {
+        "name": "Producto 394",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 394",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 395,
+    "fields": {
+        "name": "Producto 395",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 395",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 396,
+    "fields": {
+        "name": "Producto 396",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 396",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 397,
+    "fields": {
+        "name": "Producto 397",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 397",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 398,
+    "fields": {
+        "name": "Producto 398",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 398",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 399,
+    "fields": {
+        "name": "Producto 399",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 399",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 400,
+    "fields": {
+        "name": "Producto 400",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 400",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 401,
+    "fields": {
+        "name": "Producto 401",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 401",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 402,
+    "fields": {
+        "name": "Producto 402",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 402",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 403,
+    "fields": {
+        "name": "Producto 403",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 403",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 404,
+    "fields": {
+        "name": "Producto 404",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 404",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 405,
+    "fields": {
+        "name": "Producto 405",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 405",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 406,
+    "fields": {
+        "name": "Producto 406",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 406",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 407,
+    "fields": {
+        "name": "Producto 407",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 407",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 408,
+    "fields": {
+        "name": "Producto 408",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 408",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 409,
+    "fields": {
+        "name": "Producto 409",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 409",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 410,
+    "fields": {
+        "name": "Producto 410",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 410",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 411,
+    "fields": {
+        "name": "Producto 411",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 411",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 412,
+    "fields": {
+        "name": "Producto 412",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 412",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 413,
+    "fields": {
+        "name": "Producto 413",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 413",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 414,
+    "fields": {
+        "name": "Producto 414",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 414",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 415,
+    "fields": {
+        "name": "Producto 415",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 415",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 416,
+    "fields": {
+        "name": "Producto 416",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 416",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 417,
+    "fields": {
+        "name": "Producto 417",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 417",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 418,
+    "fields": {
+        "name": "Producto 418",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 418",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 419,
+    "fields": {
+        "name": "Producto 419",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 419",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 420,
+    "fields": {
+        "name": "Producto 420",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 420",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 421,
+    "fields": {
+        "name": "Producto 421",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 421",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 422,
+    "fields": {
+        "name": "Producto 422",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 422",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 423,
+    "fields": {
+        "name": "Producto 423",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 423",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 424,
+    "fields": {
+        "name": "Producto 424",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 424",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 425,
+    "fields": {
+        "name": "Producto 425",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 425",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 426,
+    "fields": {
+        "name": "Producto 426",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 426",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 427,
+    "fields": {
+        "name": "Producto 427",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 427",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 428,
+    "fields": {
+        "name": "Producto 428",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 428",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 429,
+    "fields": {
+        "name": "Producto 429",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 429",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 430,
+    "fields": {
+        "name": "Producto 430",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 430",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 431,
+    "fields": {
+        "name": "Producto 431",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 431",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 432,
+    "fields": {
+        "name": "Producto 432",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 432",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 433,
+    "fields": {
+        "name": "Producto 433",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 433",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 434,
+    "fields": {
+        "name": "Producto 434",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 434",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 435,
+    "fields": {
+        "name": "Producto 435",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 435",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 436,
+    "fields": {
+        "name": "Producto 436",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 436",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 437,
+    "fields": {
+        "name": "Producto 437",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 437",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 438,
+    "fields": {
+        "name": "Producto 438",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 438",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 439,
+    "fields": {
+        "name": "Producto 439",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 439",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 440,
+    "fields": {
+        "name": "Producto 440",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 440",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 441,
+    "fields": {
+        "name": "Producto 441",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 441",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 442,
+    "fields": {
+        "name": "Producto 442",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 442",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 443,
+    "fields": {
+        "name": "Producto 443",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 443",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 444,
+    "fields": {
+        "name": "Producto 444",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 444",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 445,
+    "fields": {
+        "name": "Producto 445",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 445",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 446,
+    "fields": {
+        "name": "Producto 446",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 446",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 447,
+    "fields": {
+        "name": "Producto 447",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 447",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 448,
+    "fields": {
+        "name": "Producto 448",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 448",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 449,
+    "fields": {
+        "name": "Producto 449",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 449",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 450,
+    "fields": {
+        "name": "Producto 450",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 450",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 451,
+    "fields": {
+        "name": "Producto 451",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 451",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 452,
+    "fields": {
+        "name": "Producto 452",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 452",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 453,
+    "fields": {
+        "name": "Producto 453",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 453",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 454,
+    "fields": {
+        "name": "Producto 454",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 454",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 455,
+    "fields": {
+        "name": "Producto 455",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 455",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 456,
+    "fields": {
+        "name": "Producto 456",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 456",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 457,
+    "fields": {
+        "name": "Producto 457",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 457",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 458,
+    "fields": {
+        "name": "Producto 458",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 458",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 459,
+    "fields": {
+        "name": "Producto 459",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 459",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 460,
+    "fields": {
+        "name": "Producto 460",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 460",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 461,
+    "fields": {
+        "name": "Producto 461",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 461",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 462,
+    "fields": {
+        "name": "Producto 462",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 462",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 463,
+    "fields": {
+        "name": "Producto 463",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 463",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 464,
+    "fields": {
+        "name": "Producto 464",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 464",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 465,
+    "fields": {
+        "name": "Producto 465",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 465",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 466,
+    "fields": {
+        "name": "Producto 466",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 466",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 467,
+    "fields": {
+        "name": "Producto 467",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 467",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 468,
+    "fields": {
+        "name": "Producto 468",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 468",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 469,
+    "fields": {
+        "name": "Producto 469",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 469",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 470,
+    "fields": {
+        "name": "Producto 470",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 470",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 471,
+    "fields": {
+        "name": "Producto 471",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 471",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 472,
+    "fields": {
+        "name": "Producto 472",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 472",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 473,
+    "fields": {
+        "name": "Producto 473",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 473",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 474,
+    "fields": {
+        "name": "Producto 474",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 474",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 475,
+    "fields": {
+        "name": "Producto 475",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 475",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 476,
+    "fields": {
+        "name": "Producto 476",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 476",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 477,
+    "fields": {
+        "name": "Producto 477",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 477",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 478,
+    "fields": {
+        "name": "Producto 478",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 478",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 479,
+    "fields": {
+        "name": "Producto 479",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 479",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 480,
+    "fields": {
+        "name": "Producto 480",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 480",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 481,
+    "fields": {
+        "name": "Producto 481",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 481",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 482,
+    "fields": {
+        "name": "Producto 482",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 482",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 483,
+    "fields": {
+        "name": "Producto 483",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 483",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 484,
+    "fields": {
+        "name": "Producto 484",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 484",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 485,
+    "fields": {
+        "name": "Producto 485",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 485",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 486,
+    "fields": {
+        "name": "Producto 486",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 486",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 487,
+    "fields": {
+        "name": "Producto 487",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 487",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 488,
+    "fields": {
+        "name": "Producto 488",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 488",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 489,
+    "fields": {
+        "name": "Producto 489",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 489",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 490,
+    "fields": {
+        "name": "Producto 490",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 490",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 491,
+    "fields": {
+        "name": "Producto 491",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 491",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 492,
+    "fields": {
+        "name": "Producto 492",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 492",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 493,
+    "fields": {
+        "name": "Producto 493",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 493",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 494,
+    "fields": {
+        "name": "Producto 494",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 494",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 495,
+    "fields": {
+        "name": "Producto 495",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 495",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 496,
+    "fields": {
+        "name": "Producto 496",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 496",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 497,
+    "fields": {
+        "name": "Producto 497",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 497",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 498,
+    "fields": {
+        "name": "Producto 498",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 498",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 499,
+    "fields": {
+        "name": "Producto 499",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 499",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+},
+{
+    "model": "pages.productmodel",
+    "pk": 500,
+    "fields": {
+        "name": "Producto 500",
+        "category": "Abarrotes",
+        "price": "25.50",
+        "stock": 100,
+        "description": "Producto de prueba 500",
+        "seller": "El Buen Mandado",
+        "color": "Blanco",
+        "product_dimensions": "10x20 cm"
+    }
+}
+]
