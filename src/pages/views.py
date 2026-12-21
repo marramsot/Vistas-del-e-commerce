@@ -4,7 +4,9 @@ from django import get_version
 from django.conf import settings
 from django.shortcuts import render, get_object_or_404, redirect
 from django.contrib.auth.decorators import login_required
-
+from django.contrib.auth.mixins import LoginRequiredMixin
+from django.views.generic import ListView, UpdateView, DeleteView
+from django.urls import reverse_lazy
 from .clases import producto, cliente
 from .models import ProductModel
 from .forms import ProductForm
@@ -33,7 +35,16 @@ def product_list(request):
         {"products": products},
     )
 
+# Listado de productos del usuario autenticado
+class ProtectedListView(LoginRequiredMixin, ListView):
+    model = ProductModel
+    template_name = "pages/product_list.html"
+    context_object_name = "products"
+    login_url = "/admin/login/"
 
+    def get_queryset(self):
+        return ProductModel.objects.filter(user=self.request.user)
+    
 # Detalle de un producto
 def product_detail(request, product_id):
     product = get_object_or_404(ProductModel, pk=product_id)
@@ -52,7 +63,9 @@ def product_create(request):
         form = ProductForm(request.POST)
 
         if form.is_valid():
-            form.save()
+            product = form.save(commit=False)
+            product.user = request.user
+            product.save()
             return redirect("product_list")
     else:
         form = ProductForm()
@@ -65,37 +78,32 @@ def product_create(request):
 
 
 # Actualizar un producto
-@login_required(login_url="/admin/login/")
-def product_update(request, product_id):
-    product = get_object_or_404(ProductModel, pk=product_id)
+class ProtectedProductUpdateView(LoginRequiredMixin, UpdateView):
+    model = ProductModel
+    form_class = ProductForm
+    template_name = "pages/product_form.html"
+    context_object_name = "product"
+    login_url = "/admin/login/"
+    pk_url_kwarg = "product_id"
+    extra_context = {"title": "Actualizar producto"}
 
-    if request.method == "POST":
-        form = ProductForm(request.POST, instance=product)
+    def get_queryset(self):
+        return ProductModel.objects.filter(user=self.request.user)
 
-        if form.is_valid():
-            form.save()
-            return redirect("product_list")
-    else:
-        form = ProductForm(instance=product)
-
-    return render(
-        request,
-        "pages/product_form.html",
-        {"form": form, "title": "Actualizar producto"},
-    )
+    def get_success_url(self):
+        return reverse_lazy("my_products")
 
 
 # Eliminar un producto
-@login_required(login_url="/admin/login/")
-def product_delete(request, product_id):
-    product = get_object_or_404(ProductModel, pk=product_id)
+class ProtectedProductDeleteView(LoginRequiredMixin, DeleteView):
+    model = ProductModel
+    template_name = "pages/product_delete.html"
+    context_object_name = "product"
+    login_url = "/admin/login/"
+    pk_url_kwarg = "product_id"
 
-    if request.method == "POST":
-        product.delete()
-        return redirect("product_list")
+    def get_queryset(self):
+        return ProductModel.objects.filter(user=self.request.user)
 
-    return render(
-        request,
-        "pages/product_delete.html",
-        {"product": product},
-    )
+    def get_success_url(self):
+        return reverse_lazy("my_products")
