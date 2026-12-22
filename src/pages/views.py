@@ -66,7 +66,7 @@ def product_create(request):
             product = form.save(commit=False)
             product.user = request.user
             product.save()
-            return redirect("product_list")
+            return redirect("my_products")
     else:
         form = ProductForm()
 

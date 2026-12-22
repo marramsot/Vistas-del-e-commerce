@@ -1,3 +1,4 @@
+
 {% extends "layouts/index.html" %}
 
 {% block title %}Listado de productos{% endblock %}
@@ -10,14 +11,32 @@
     </h1>
 
     <h2 style="font-size: 24px; margin-bottom: 20px;">
-      Listado de productos
+      {% if request.resolver_match.url_name == "my_products" %}
+        Mis productos
+      {% else %}
+        Listado de productos
+      {% endif %}
     </h2>
 
     {% if user.is_authenticated %}
-      <a href="{% url 'product_create' %}"
-         style="background-color: #166534; color: #FFFFFF; padding: 10px 15px; border-radius: 6px;">
-        Registrar producto
-      </a>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+        <a href="{% url 'product_create' %}"
+           style="background-color: #166534; color: #FFFFFF; padding: 10px 15px; border-radius: 6px;">
+          Registrar producto
+        </a>
+
+        {% if request.resolver_match.url_name == "my_products" %}
+          <a href="{% url 'product_list' %}"
+             style="border: 1px solid #166534; color: #166534; padding: 10px 15px; border-radius: 6px;">
+            Todos los productos
+          </a>
+        {% else %}
+          <a href="{% url 'my_products' %}"
+             style="border: 1px solid #166534; color: #166534; padding: 10px 15px; border-radius: 6px;">
+            Mis productos
+          </a>
+        {% endif %}
+      </div>
     {% else %}
       <a href="{% url 'admin:login' %}?next={{ request.path }}"
          style="color: #166534;">
@@ -47,7 +66,7 @@
             Ver detalle
           </a>
 
-          {% if user.is_authenticated %}
+          {% if user.is_authenticated and product.user_id == user.id %}
             <a href="{% url 'product_update' product.id %}"
                style="color: #2563EB; margin-right: 15px;">
               Editar

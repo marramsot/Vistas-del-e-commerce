@@ -1,0 +1,216 @@
+{% extends "layouts/index.html" %}
+
+{% block title %}Ventas | El Buen Mandado{% endblock %}
+
+{% block body %}
+  <style>
+    .ventas-container {
+      padding: 30px 20px;
+      width: 100%;
+    }
+
+    .ventas-title {
+      font-size: 32px;
+      font-weight: bold;
+      color: #166534;
+    }
+
+    .ventas-subtitle {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .ventas-content {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .product-card,
+    .cart-card {
+      padding: 20px;
+      border: 1px solid #CCCCCC;
+      border-radius: 8px;
+      background-color: #FFFFFF;
+    }
+
+    .product-name {
+      font-size: 20px;
+      color: #166534;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      color: #166534;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #166534;
+      color: #FFFFFF;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    .button:hover {
+      background-color: #14532D;
+    }
+
+    .cart-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #CCCCCC;
+    }
+
+    .cart-total {
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 20px;
+      color: #166534;
+    }
+
+    .checkout-button {
+      width: 100%;
+    }
+
+    .navigation {
+      margin: 15px 0 25px;
+    }
+
+    .navigation a {
+      color: #166534;
+      margin-right: 15px;
+    }
+
+    .out-of-stock {
+      color: #B91C1C;
+      margin-top: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .ventas-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <div class="ventas-container">
+
+    <h1 class="ventas-title">El Buen Mandado</h1>
+    <h2 class="ventas-subtitle">Ventas</h2>
+
+    <nav class="navigation">
+      <a href="{% url 'home' %}">Inicio</a>
+      <a href="{% url 'product_list' %}">Todos los productos</a>
+      <a href="{% url 'my_products' %}">Mis productos</a>
+    </nav>
+
+    <div class="ventas-content">
+
+      <!-- Catálogo de productos -->
+      <section>
+        <h3 class="section-title">Catálogo de productos</h3>
+
+        <div class="products-grid">
+          {% for product in products %}
+            <article class="product-card">
+
+              <h4 class="product-name">{{ product.name }}</h4>
+
+              <p><strong>Categoría:</strong> {{ product.category }}</p>
+              <p>{{ product.description }}</p>
+
+              <p class="price">
+                ${{ product.price|floatformat:2 }}
+              </p>
+
+              <p>
+                <strong>Disponibles:</strong> {{ product.stock }}
+              </p>
+
+              {% if product.stock > 0 %}
+                <form method="post"
+                      action="{% url 'add_to_cart' product.id %}">
+                  {% csrf_token %}
+
+                  <button type="submit" class="button">
+                    Agregar al carrito
+                  </button>
+                </form>
+              {% else %}
+                <p class="out-of-stock">Producto agotado</p>
+              {% endif %}
+
+            </article>
+          {% empty %}
+            <p>No hay productos disponibles.</p>
+          {% endfor %}
+        </div>
+      </section>
+
+      <!-- Carrito de compras -->
+      <section class="cart-card">
+        <h3 class="section-title">Carrito de compras</h3>
+
+        {% for item in cart_items %}
+          <div class="cart-item">
+            <p><strong>{{ item.product.name }}</strong></p>
+
+            <p>Cantidad: {{ item.quantity }}</p>
+
+            <p>
+              Precio: ${{ item.product.price|floatformat:2 }}
+            </p>
+
+            <p>
+              Subtotal: ${{ item.subtotal|floatformat:2 }}
+            </p>
+          </div>
+        {% empty %}
+          <p>Tu carrito está vacío.</p>
+        {% endfor %}
+
+        <p class="cart-total">
+          Total: ${{ total|floatformat:2 }}
+        </p>
+
+        <!-- Formulario del pedido -->
+        {% if cart_items %}
+          <form method="post" action="{% url 'process_order' %}">
+            {% csrf_token %}
+
+            <button type="submit" class="button checkout-button">
+              Confirmar pedido
+            </button>
+          </form>
+        {% endif %}
+
+      </section>
+
+    </div>
+  </div>
+{% endblock %}
